@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geography Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Geography Quiz</h1>
+  <p id="question"></p>
+  <div id="answers"></div>
+  <p id="score"></p>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<div id="menu" class="screen">
+  <button onclick="showScreen('capitals')">Capitals</button>
+  <button onclick="showScreen('flags')">Flags</button>
+</div>
+
+<div id="capitals" class="screen" hidden>
+  <p id="question"></p>
+  <div id="answers"></div>
+  <p id="score"></p>
+  <button onclick="showScreen('menu')">Back to menu</button>
+</div>
+
+<div id="flags" class="screen" hidden>
+  <p>Flag quiz goes here</p>
+  <button onclick="showScreen('menu')">Back to menu</button>
+</div>
